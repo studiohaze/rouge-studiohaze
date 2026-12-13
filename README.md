@@ -26,8 +26,6 @@ The Topaz lexer handles plain and triple-quoted strings, interpolation, Unicode 
 
 ```sh
 gem install rouge -v 5.1.0 --no-document
-gem install minitest -v 5.25.5 --no-document
-ruby -Ilib test/languages_test.rb
 gem build rouge-studiohaze.gemspec
 ```
 
