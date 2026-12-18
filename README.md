@@ -2,6 +2,8 @@
 
 A Rouge plugin for [Topaz](https://topaz.ooo/) and [Lispex](https://www.lispex.com/), from STUDIO HAZE. It registers `topaz` for `.tpz` files and `lispex` for `.lspx` files.
 
+The highlighting rules follow the Topaz 5.21 and Lispex 1.21 syntax lines. Syntax highlighting is not language validation or a claim of compatibility with Topaz 6.0 or Lispex 2.0.
+
 ## Install
 
 Add it to your Gemfile from this repository.
@@ -31,9 +33,9 @@ gem build rouge-studiohaze.gemspec
 
 ## Links
 
-- [Topaz documentation](https://topaz.ooo/en/docs)
+- [Topaz 5.21 documentation](https://topaz.ooo/v5.21/en/docs)
 - [Topaz source](https://github.com/studiohaze/topaz)
-- [Lispex documentation](https://www.lispex.com/en/docs)
+- [Lispex 1.21 documentation](https://www.lispex.com/v1.21/en/docs)
 
 ## License
 
